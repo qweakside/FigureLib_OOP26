@@ -31,7 +31,8 @@ public class Vector {
     }
 
     public double cross(Vector other) {
-        return this.dx * other.dx - this.dy * other.dy;
+        return this.dx * other.dy - this.dy * other.dx;
+
     }
     @Override
     public String toString(){
