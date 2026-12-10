@@ -9,6 +9,7 @@ public class Main {
                 new Point(3, 0),
                 new Point(0, 4)
         ));
-        System.out.println(triangle.getArea());
+        System.out.println(triangle);
+        System.out.println(triangle.contains(new Point(0,1)));
     }
 }
